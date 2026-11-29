@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "apps": [
     {
       "id": "삼체",
@@ -2979,6 +2979,20 @@
       "premium": "apps/가호_quiz.html",
       "desc": "무라카미 하루키가 처음으로 여성을 단독 주인공으로 세운 2026년 장편 『가호』 — 소개팅 자리의 모욕에서 마루 밑 개미핥기, 어머니에게 빙의한",
       "cover": "covers/가호.webp",
+      "cover_style": "3-인쇄질감"
+    },
+    {
+      "id": "궤도",
+      "type": "quiz",
+      "title": "궤도",
+      "author": "서맨사 하비",
+      "date": "2026-11-29",
+      "color1": "#ffd36e",
+      "color2": "#ff8a5c",
+      "teaser": "apps/궤도_teaser.html",
+      "premium": "apps/궤도_quiz.html",
+      "desc": "2024년 부커상을 만장일치로 받은 서맨사 하비의 『궤도』 — 국제우주정거장의 여섯 사람이 하루에 지구를 열여섯 바퀴 도는 단 하루를, 90분마",
+      "cover": "covers/궤도.webp",
       "cover_style": "3-인쇄질감"
     }
   ]
