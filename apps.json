@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "apps": [
     {
       "id": "삼체",
@@ -2993,6 +2993,20 @@
       "premium": "apps/궤도_quiz.html",
       "desc": "2024년 부커상을 만장일치로 받은 서맨사 하비의 『궤도』 — 국제우주정거장의 여섯 사람이 하루에 지구를 열여섯 바퀴 도는 단 하루를, 90분마",
       "cover": "covers/궤도.webp",
+      "cover_style": "3-인쇄질감"
+    },
+    {
+      "id": "재이",
+      "type": "quiz",
+      "title": "재이",
+      "author": "조남주",
+      "date": "2026-11-30",
+      "color1": "#8affc1",
+      "color2": "#5ee7d8",
+      "teaser": "apps/재이_teaser.html",
+      "premium": "apps/재이_quiz.html",
+      "desc": "달동네에서 한강 뷰 43층까지 건너간 여자 — 조남주 『재이』의 네 장(단절·조력자·성찰적 비순종·운)을 30문항 반복 마스터 퀴즈와 완독 인포",
+      "cover": "covers/재이.webp",
       "cover_style": "3-인쇄질감"
     }
   ]
