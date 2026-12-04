@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "apps": [
     {
       "id": "삼체",
@@ -3049,6 +3049,20 @@
       "premium": "apps/ai_신의_탄생_인간의_종말_quiz.html",
       "desc": "초지능은 인류를 미워해서가 아니라 고려 대상에서 지워서 끝낸다 — 유드코스키·소아레스의 『AI, 신의 탄생 인간의 종말』 핵심 논증을 길러진 마",
       "cover": "covers/ai_신의_탄생_인간의_종말.webp",
+      "cover_style": "2-미니멀"
+    },
+    {
+      "id": "마침내_특이점이_시작된다",
+      "type": "quiz",
+      "title": "마침내 특이점이 시작된다",
+      "author": "레이 커즈와일",
+      "date": "2026-12-04",
+      "color1": "#ff8ad0",
+      "color2": "#b78bf5",
+      "teaser": "apps/마침내_특이점이_시작된다_teaser.html",
+      "premium": "apps/마침내_특이점이_시작된다_quiz.html",
+      "desc": "마침내 특이점이 시작된다 — 미미팩토리 신작",
+      "cover": "covers/마침내_특이점이_시작된다.webp",
       "cover_style": "2-미니멀"
     }
   ]
