@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "apps": [
     {
       "id": "삼체",
@@ -3077,6 +3077,20 @@
       "premium": "apps/이상한_지도_quiz.html",
       "desc": "일곱 마리 요괴가 그려진 고지도 한 장에서 시작해 폐집락에 묻힌 진상까지 — 우케쓰 『이상한 지도』를 30문항 반복 마스터 퀴즈와 완독 인포그래",
       "cover": "covers/이상한_지도.webp",
+      "cover_style": "1-내용화"
+    },
+    {
+      "id": "아메리칸_학원",
+      "type": "quiz",
+      "title": "아메리칸 학원",
+      "author": "이민진",
+      "date": "2026-12-07",
+      "color1": "#8affc1",
+      "color2": "#5ee7d8",
+      "teaser": "apps/아메리칸_학원_teaser.html",
+      "premium": "apps/아메리칸_학원_quiz.html",
+      "desc": "『파친코』 이민진이 10년 만에 내놓은 1,156쪽 대작 『아메리칸 학원』을, 개포동에서 오렌지카운티까지 이어지는 고씨 가족의 이주 경로를 따라",
+      "cover": "covers/아메리칸_학원.webp",
       "cover_style": "1-내용화"
     }
   ]
