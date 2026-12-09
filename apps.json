@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "apps": [
     {
       "id": "삼체",
@@ -3106,6 +3106,20 @@
       "desc": "『돈의 심리학』의 모건 하우절이 이번엔 버는 법이 아니라 쓰는 법을 묻습니다 — 부 = 가진 것 − 원하는 것이라는 한 줄을 따라 『돈의 방정식",
       "cover": "covers/돈의_방정식.webp",
       "cover_style": "2-미니멀"
+    },
+    {
+      "id": "할매",
+      "type": "quiz",
+      "title": "할매",
+      "author": "황석영",
+      "date": "2026-12-09",
+      "color1": "#7aa6ff",
+      "color2": "#b78bf5",
+      "teaser": "apps/할매_teaser.html",
+      "premium": "apps/할매_quiz.html",
+      "desc": "새 한 마리의 죽음에서 싹튼 육백년 팽나무가 증언하는 이 땅의 역사 — 황석영이 5년 만에 내놓은 장편 『할매』를, 아무르 강변의 개똥지빠귀부터",
+      "cover": "covers/할매.webp",
+      "cover_style": "3-인쇄질감"
     }
   ]
 }
