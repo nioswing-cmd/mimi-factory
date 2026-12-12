@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "apps": [
     {
       "id": "삼체",
@@ -3147,6 +3147,20 @@
       "premium": "apps/백지_앞에서_quiz.html",
       "desc": "최은영의 첫 산문집 『백지 앞에서』를 30문항 반복 마스터 퀴즈와 완독 인포그래픽 리포트로 익히는 웹앱 — 버려진 일기장에서 긴 겨울, 1745",
       "cover": "covers/백지_앞에서.webp",
+      "cover_style": "3-인쇄질감"
+    },
+    {
+      "id": "시간의_감촉",
+      "type": "quiz",
+      "title": "시간의 감촉",
+      "author": "은희경",
+      "date": "2026-12-12",
+      "color1": "#ffd36e",
+      "color2": "#ff8a5c",
+      "teaser": "apps/시간의_감촉_teaser.html",
+      "premium": "apps/시간의_감촉_quiz.html",
+      "desc": "은희경의 대산문학상 수상작 『시간의 감촉』을 30문항 반복 마스터 퀴즈로 익히고, 예순다섯 동갑 자매 안나와 경선의 네 부를 완독 인포그래픽 리",
+      "cover": "covers/시간의_감촉.webp",
       "cover_style": "3-인쇄질감"
     }
   ]
