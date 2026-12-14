@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "apps": [
     {
       "id": "삼체",
@@ -3175,6 +3175,20 @@
       "premium": "apps/눈_내리는_삼일포_quiz.html",
       "desc": "좀먹어 구멍 난 옛 그림이 ‘눈 내리는 풍경’이 되기까지 — 김연수의 일곱번째 소설집 『눈 내리는 삼일포』 아홉 편을, 틀리면 다시 돌아오는 3",
       "cover": "covers/눈_내리는_삼일포.webp",
+      "cover_style": "3-인쇄질감"
+    },
+    {
+      "id": "바움가트너",
+      "type": "quiz",
+      "title": "바움가트너",
+      "author": "폴 오스터",
+      "date": "2026-12-14",
+      "color1": "#c3a1ff",
+      "color2": "#ff8ad0",
+      "teaser": "apps/바움가트너_teaser.html",
+      "premium": "apps/바움가트너_quiz.html",
+      "desc": "폴 오스터가 끝을 예감하며 쓴 마지막 장편 『바움가트너』 — 탄 냄비·환지통·꿈의 전화·늑대의 도시를 30문항 반복 마스터 퀴즈와 완독 인포그래",
+      "cover": "covers/바움가트너.webp",
       "cover_style": "3-인쇄질감"
     }
   ]
