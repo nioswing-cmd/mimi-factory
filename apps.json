@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "apps": [
     {
       "id": "삼체",
@@ -3217,6 +3217,20 @@
       "premium": "apps/지능의_기원_quiz.html",
       "desc": "쌀알만 한 벌레의 ‘좋음과 나쁨’에서 시작해 바닥핵의 시행착오, 새겉질의 머릿속 극장, 남의 마음을 읽는 정신화, 생각을 쌓는 언어까지 — AI",
       "cover": "covers/지능의_기원.webp",
+      "cover_style": "2-미니멀"
+    },
+    {
+      "id": "완벽한_원시인",
+      "type": "quiz",
+      "title": "완벽한 원시인",
+      "author": "자청",
+      "date": "2026-12-17",
+      "color1": "#ff8ad0",
+      "color2": "#b78bf5",
+      "teaser": "apps/완벽한_원시인_teaser.html",
+      "premium": "apps/완벽한_원시인_quiz.html",
+      "desc": "자청 『완벽한 원시인』의 15개 버튼 설계도를 수면·물·호흡부터 몰입까지 30문항 반복 마스터 퀴즈와 완독 인포그래픽 리포트로 익히는 단일 HT",
+      "cover": "covers/완벽한_원시인.webp",
       "cover_style": "2-미니멀"
     }
   ]
