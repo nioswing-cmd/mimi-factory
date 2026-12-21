@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "apps": [
     {
       "id": "삼체",
@@ -3273,6 +3273,20 @@
       "premium": "apps/안녕이라_그랬어_quiz.html",
       "desc": "김애란이 팔 년 만에 낸 소설집 『안녕이라 그랬어』(문학동네, 2025)의 단편 일곱 편을 30문항 반복 마스터 퀴즈로 익히고, 초대·공간·돈·",
       "cover": "covers/안녕이라_그랬어.webp",
+      "cover_style": "3-인쇄질감"
+    },
+    {
+      "id": "찌니주의보",
+      "type": "quiz",
+      "title": "찌니주의보",
+      "author": "정지아",
+      "date": "2026-12-21",
+      "color1": "#7aa6ff",
+      "color2": "#b78bf5",
+      "teaser": "apps/찌니주의보_teaser.html",
+      "premium": "apps/찌니주의보_quiz.html",
+      "desc": "정지아가 『아버지의 해방일지』 이후 사 년 만에 낸 장편 『찌니주의보』(창비, 2026)를 30문항 반복 마스터 퀴즈로 익히고, 평균 연령 일흔",
+      "cover": "covers/찌니주의보.webp",
       "cover_style": "3-인쇄질감"
     }
   ]
