@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "apps": [
     {
       "id": "삼체",
@@ -3287,6 +3287,20 @@
       "premium": "apps/찌니주의보_quiz.html",
       "desc": "정지아가 『아버지의 해방일지』 이후 사 년 만에 낸 장편 『찌니주의보』(창비, 2026)를 30문항 반복 마스터 퀴즈로 익히고, 평균 연령 일흔",
       "cover": "covers/찌니주의보.webp",
+      "cover_style": "3-인쇄질감"
+    },
+    {
+      "id": "첫_여름_완주",
+      "type": "quiz",
+      "title": "첫 여름, 완주",
+      "author": "김금희",
+      "date": "2026-12-22",
+      "color1": "#5ee7d8",
+      "color2": "#7aa6ff",
+      "teaser": "apps/첫_여름_완주_teaser.html",
+      "premium": "apps/첫_여름_완주_quiz.html",
+      "desc": "빚을 남기고 사라진 선배를 찾아 완주 마을로 간 성우 손열매의 한 철 — 김금희의 ‘듣는 소설’ 『첫 여름, 완주』를 30문항 반복 마스터 퀴즈",
+      "cover": "covers/첫_여름_완주.webp",
       "cover_style": "3-인쇄질감"
     }
   ]
